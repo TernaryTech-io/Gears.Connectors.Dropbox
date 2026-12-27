@@ -30,7 +30,11 @@ Add one to the project's Vault:
 
 ```bash
 dotnet build
+dotnet test --project tests/Gears.Connectors.Dropbox.Tests
 ```
+
+The tests use a fake service. To run them against the real one too, set `GEARS_DROPBOX`; the comments in `tests/` say what
+it holds.
 
 It's built on [Gears.Core](https://github.com/TernaryTech-io/Gears.Core), at the version `GearsCoreVersion` sets in
 `Directory.Packages.props`. It calls Dropbox's HTTP API directly, with no Dropbox SDK.
