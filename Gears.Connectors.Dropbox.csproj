@@ -11,6 +11,8 @@
     <RootNamespace>Gears.Connectors.Dropbox</RootNamespace>
     <Description>The Gears Dropbox connector: a Dropbox folder as connected storage, with a sign-in credential, a folder picker and a node. Install it in Gears from Administration › Settings › Connectors.</Description>
     <PackageTags>gears;gears-connector;dropbox</PackageTags>
+    <!-- The tests are a project of their own, below this one. -->
+    <DefaultItemExcludes>$(DefaultItemExcludes);tests/**</DefaultItemExcludes>
   </PropertyGroup>
 
   <ItemGroup>
