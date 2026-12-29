@@ -18,6 +18,6 @@
     <PackageProjectUrl>https://github.com/TernaryTech-io/Gears.Connectors.Dropbox</PackageProjectUrl>
     <RepositoryUrl>https://github.com/TernaryTech-io/Gears.Connectors.Dropbox</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
-    <PackageTags>gears;gears-connector</PackageTags>
+    <PackageTags>gears;gears-connector;dropbox</PackageTags>
   </PropertyGroup>
 </Project>
